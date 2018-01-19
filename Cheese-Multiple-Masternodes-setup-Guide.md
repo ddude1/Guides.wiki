@@ -1,5 +1,3 @@
-# Cheese Multiple Masternodes setup Guide
-
 Step-by-step guide for starting multiple masternodes (3 masternodes in this example)
 
 ## Requirements
