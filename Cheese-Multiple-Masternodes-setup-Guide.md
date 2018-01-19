@@ -1,26 +1,26 @@
-# Multiple Masternodes setup Guide
+# Cheese Multiple Masternodes setup Guide
 
 Step-by-step guide for starting multiple masternodes (3 masternodes in this example)
 
 ## Requirements
 
-     - crave wallet running on your local computer with at least 500 cravecoins for every masternode 
-     - white static IP with open ports for masternodes
+     - Cheese wallet running on your local computer with at least 250000 Cheese for every masternode 
+     - static IP with open ports for masternodes. 
 
 ### STEP 1 : Prepairing masternodes
 
     1 - Choose the place where you will hold you masternodes dirs (you need 1,5Gb free space for every masternode)
-    2 - Create folder "CraveMN1" there
-    3 - Copy file "crave-qt.exe" in folder "CraveMN1"
-    4 - Create in folder "CraveMN1" new folder "data"
-    5 - Copy file "blk0001.dat" and folder "txleveldb" in created folder "data" 
-    6 - Rename "crave-qt.exe" to the "crave-mn1.exe" 
+    2 - Create folder "CheeseMN1" there
+    3 - Copy file "Cheese.exe" in folder "CheeseMN1"
+    4 - Create in folder "CheeseMN1" new folder "data"
+    5 - Copy file "blk0001.dat" and folder "txleveldb" in created folder "data" from the existing %appdata% folder for Cheese
+    6 - Rename "Cheese.exe" to the "Cheese-mn1.exe" 
     7 - Press Win+R and type "cmd" and press Enter
     8 - Now type there:
 
-> echo start crave-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
+> echo start Cheese-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
     
-    9 - Move file "startmn1.cmd" from Desktop to the "CraveMN1" folder
+    9 - Move file "startmn1.cmd" from Desktop to the "CheeseMN1" folder
     10 - Repeat the process from step 2 for each masternode you want to created, with changing mn1 to mn2, mn3
     11 - Run startmn1.cmd, startmn2.cmd and startmn3.cmd, wait for complete loading wallets and complete syncing with blockchain
     12 - Now you can exit from each running masternode wallets
@@ -30,7 +30,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
     1 - Open your main wallet where you have your coins
     2 - Go to Recieve tab
     3 - Press button "New address" and enter "Masternode 1" in Label (do not check "Stealth address")
-    4 - Send to this address exactly 500 CRAVE
+    4 - Send to this address exactly 250000 Cheese
     5 - Wait for 1 confirmation of transaction and go to the Debug console
     6 - Run command "masternode genkey" and write down generated key (this is your masternode private key)
     7 - Run command "masternode outputs" and write down hexnumbers (this is your masternode tx) and digit after ":" (this is tx index)
@@ -55,17 +55,10 @@ When you get to step 7 "masternode outputs" in third time you will see 3 lines w
    
 ***
 
-*Steps 8-15 creates masternode.conf. You can skip this steps and create it by yourself.
-It have format:*
-> ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX
-*One line - one masternode config*
-
-***
-
 ### STEP 3 : Configuring masternodes
 
-    1 - Go to "CraveMN1/data" folder
-    2 - Open "crave.conf" in Notepad
+    1 - Go to "CheeseMN1/data" folder
+    2 - Open "Cheese.conf" in Notepad
     3 - Type there:
 
 > port=PORT
@@ -75,7 +68,7 @@ It have format:*
         
     4 - Replace PORT with port for your Masternode 1, IP:PORT with your external white ip and the same port for you Masternode 1
     5 - Replace PRIVKEY with masternode private key you generated with "masternode genkey" in controller wallet for Masternode 1
-    6 - Save it and repeat process for Masternode 2 and Masternode 3.
+    6 - Save it and repeat process for Masternode 2 and Masternode 3 using a different value for the port.
 
 ### STEP 4 : Starting masternodes
 
@@ -85,4 +78,5 @@ It have format:*
     4 - Press "Start All"
 
 Thats all folks. You have created 3 working masternodes.
-Don't be afraid to running PoS on controller wallet. It's do not damaged your masternode transactions because all masternode coins will be excluded from PoS.
+
+> _**If this guide helped you, please feel free to throw some cheese at me : CXRav19t6ZcdgUgKJ5FqG3Gp4hpmMV6u7c**_
