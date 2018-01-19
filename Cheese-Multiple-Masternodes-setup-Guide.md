@@ -9,7 +9,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 
     1 - Choose the place where you will hold you masternodes dirs (you need 1,5Gb free space for every masternode)
     2 - Create folder "CheeseMN1" there
-    3 - Copy file "Cheese.exe" in folder "CheeseMN1"
+    3 - Copy file "Cheese-qt.exe" in folder "CheeseMN1"
     4 - Create in folder "CheeseMN1" new folder "data"
     5 - Copy file "blk0001.dat" and folder "txleveldb" in created folder "data" from the existing %appdata% folder for Cheese
     6 - Rename "Cheese.exe" to the "Cheese-mn1.exe" 
@@ -27,7 +27,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 
     1 - Open your main wallet where you have your coins
     2 - Go to Recieve tab
-    3 - Press button "New address" and enter "Masternode 1" in Label (do not check "Stealth address")
+    3 - Press button "New address" and enter "MN1" in Label (do not check "Stealth address")  
     4 - Send to this address exactly 250000 Cheese
     5 - Wait for 1 confirmation of transaction and go to the Debug console
     6 - Run command "masternode genkey" and write down generated key (this is your masternode private key)
