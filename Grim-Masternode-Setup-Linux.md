@@ -36,7 +36,7 @@ This guide will show you how to setup a cold node. This means the masternode its
 
 
 
-### STEP 1 : Prepairing masternodes
+### STEP 1 : Preparing masternodes
 
     1 - Choose the place where you will hold you masternodes dirs (you need 1,5Gb free space for every masternode)
     2 - Create folder "CheeseMN1" there
